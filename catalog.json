@@ -1,0 +1,146 @@
+{
+ "settings": {
+  "name": {
+   "en": "Sample Company",
+   "ur": "نمونہ کمپنی",
+   "ps": "د نمونې شرکت"
+  },
+  "tagline": {
+   "en": "Quality products, all in one place",
+   "ur": "معیاری مصنوعات، ایک ہی جگہ",
+   "ps": "معیاري توکي، په یو ځای کې"
+  },
+  "about": {
+   "en": "We are a trusted company serving customers with quality products and honest prices. Browse our catalog and message us to order.",
+   "ur": "ہم ایک قابلِ اعتماد کمپنی ہیں جو معیاری مصنوعات اور مناسب قیمتوں پر گاہکوں کی خدمت کرتی ہے۔ ہمارا کیٹلاگ دیکھیں اور آرڈر کے لیے ہمیں پیغام بھیجیں۔",
+   "ps": "موږ یوه باوري شرکت یو چې مشتریانو ته معیاري توکي او مناسبې بیې وړاندې کوو. زموږ کتلاګ وګورئ او د آرډر لپاره موږ ته پیغام ولیږئ."
+  },
+  "address": {
+   "en": "Your address here",
+   "ur": "آپ کا پتہ یہاں",
+   "ps": "ستاسو پته دلته"
+  },
+  "languages": [
+   "en",
+   "ur",
+   "ps"
+  ],
+  "defaultLang": "en",
+  "currency": "Rs",
+  "showPrices": true,
+  "whatsapp": "923001234567",
+  "phone": "+923001234567",
+  "email": "info@example.com",
+  "facebook": "",
+  "instagram": "",
+  "brand": "#0f2e2a",
+  "accent": "#b8975a",
+  "logo": "",
+  "cover": "",
+  "adminPassword": "admin123",
+  "categories": [
+   {
+    "id": "bags",
+    "name": {
+     "en": "Bags",
+     "ur": "بیگ",
+     "ps": "کڅوړې"
+    }
+   },
+   {
+    "id": "shoes",
+    "name": {
+     "en": "Shoes",
+     "ur": "جوتے",
+     "ps": "بوټان"
+    }
+   },
+   {
+    "id": "acc",
+    "name": {
+     "en": "Accessories",
+     "ur": "لوازمات",
+     "ps": "لوازم"
+    }
+   }
+  ]
+ },
+ "products": [
+  {
+   "id": "p1",
+   "name": {
+    "en": "Classic Leather Bag",
+    "ur": "کلاسک چمڑے کا بیگ",
+    "ps": "کلاسیک د څرمنې کڅوړه"
+   },
+   "description": {
+    "en": "Handmade leather bag with strong stitching and a roomy inside.",
+    "ur": "مضبوط سلائی اور کھلی جگہ والا ہاتھ سے بنا چمڑے کا بیگ۔",
+    "ps": "په لاس جوړه شوې د څرمنې کڅوړه چې قوي ګنډل او پراخه داخلي برخه لري."
+   },
+   "cat": "bags",
+   "price": 8500,
+   "oldPrice": 0,
+   "badge": "new",
+   "featured": true,
+   "images": []
+  },
+  {
+   "id": "p2",
+   "name": {
+    "en": "Everyday Sneakers",
+    "ur": "روزمرہ اسنیکرز",
+    "ps": "ورځني سنیکرز"
+   },
+   "description": {
+    "en": "Light and comfortable shoes for daily use.",
+    "ur": "روزانہ استعمال کے لیے ہلکے اور آرام دہ جوتے۔",
+    "ps": "د ورځنۍ کارونې لپاره سپک او آرامه بوټان."
+   },
+   "cat": "shoes",
+   "price": 6200,
+   "oldPrice": 7500,
+   "badge": "sale",
+   "featured": false,
+   "images": []
+  },
+  {
+   "id": "p3",
+   "name": {
+    "en": "Travel Wallet",
+    "ur": "ٹریول والیٹ",
+    "ps": "د سفر بټوه"
+   },
+   "description": {
+    "en": "Slim wallet with card slots and a zip pocket.",
+    "ur": "کارڈ سلاٹس اور زپ والی جیب کے ساتھ باریک والیٹ۔",
+    "ps": "پتلی بټوه د کارډ ځایونو او زپ جیب سره."
+   },
+   "cat": "acc",
+   "price": 1800,
+   "oldPrice": 0,
+   "badge": "",
+   "featured": false,
+   "images": []
+  },
+  {
+   "id": "p4",
+   "name": {
+    "en": "Canvas Backpack",
+    "ur": "کینوس بیک پیک",
+    "ps": "کینوس بیګ پیک"
+   },
+   "description": {
+    "en": "Strong backpack for school, work or travel.",
+    "ur": "اسکول، کام یا سفر کے لیے مضبوط بیک پیک۔",
+    "ps": "د ښوونځي، کار یا سفر لپاره قوي بیګ پیک."
+   },
+   "cat": "bags",
+   "price": 4500,
+   "oldPrice": 0,
+   "badge": "soldout",
+   "featured": false,
+   "images": []
+  }
+ ]
+}
